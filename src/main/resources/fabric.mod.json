@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "zenova_one",
+  "version": "${version}",
+  "name": "Zenova One",
+  "description": "Visuals, performance tools, screenshot enhancer and a Dynamic Island media widget.",
+  "authors": ["Zenova"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.zenova.one.ZenovaOne"] },
+  "mixins": ["zenova_one.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": { "sodium": "*", "distanthorizons": "*" }
+}

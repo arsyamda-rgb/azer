@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "dev.zenova.one.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "FogMixin",
+    "GameRendererMixin",
+    "InGameHudMixin",
+    "SimpleOptionMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
